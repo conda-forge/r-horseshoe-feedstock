@@ -3,7 +3,7 @@
 
 package:
   name: r-horseshoe
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6c647314149e9862cfeb6e37408379772f88f11c2c0972847bf5c2f994e113e2
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
